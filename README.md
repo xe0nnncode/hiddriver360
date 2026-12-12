@@ -1,5 +1,5 @@
 # HidDriver 360
-Experimental on-console HID driver focussing on providing third party, non xinput controller support to the xbox 360 without dongles.
+HID driver focusing on providing third party, non xinput controller support to the xbox 360 without dongles.
 
 ## What works
 - Supports both 17559 retail and 17489 devkit dashboards
@@ -9,8 +9,7 @@ Experimental on-console HID driver focussing on providing third party, non xinpu
 - The controller works in all tested games
 
 ## Current limitations
-- rumble is currently implemented for wired DualSense, DualSense Edge, DualShock 4, and DualShock 3 controllers; other HID devices remain input-only
-- adaptive triggers are sadly locked down to stiffness and issues with config.
+- rumble is currently implemented for wired DualSense, DualSense Edge, DualShock 4, and DualShock 3 controllers; other HID devices remain input-only.
 
 ## Supported controllers
 - DualShock 4 (PS4 controller)
@@ -27,24 +26,43 @@ Experimental on-console HID driver focussing on providing third party, non xinpu
 3. Controllers with a built in mapping will start working right away, for all other controllers that are USB HID compliant a mapping assistant will be started that guides you through the process of mapping your controller
 4. enjoy :)
 
-(OPTIONAL)
-To use adaptive triggers (to configure them), you will have to use an FTP server to your Xbox to change the config.ini file in the Hdd:/, this is
-until I fix the issues with detecting the Usb:/ or add a menu.
+## How to use adaptive triggers!
+-BACK + D-pad = Configure LEFT trigger (L2)
+-START + D-pad = Configure RIGHT trigger (R2)
+
+Right Trigger
+-Start + D-Pad Up/Down = Strength +1 or -1
+-Start + D-Pad Left/Right = Previous or Next mode (Setting mode to "Off" requires you to unplug and replug your controller, looking to fix this in a future update!)
+-RB + Start + D-Pad Up/Down = Start Position
+-LB + Start + D-Pad Up/Down = Frequency +1 or -1
+
+Left Trigger
+-Back + D-Pad Up/Down = Strength +1 or -1
+-Back + D-Pad Left/Right = Previous or Next mode 
+-RB + Back + D-Pad Up/Down = Start Position
+-LB + Back + D-Pad Up/Down = Frequency +1 or -1
 
 ## How to build
-1. Acquire the official Xbox 360 SDK using black magic
-2. Install visual studio 2010 ultimate and visual studio 2019
+1. Acquire the newest official Xbox 360 SDK using black magic
+2. Install visual studio 2010 ultimate and visual studio 2010
 3. Install the sdk using the "FULL" preset
-4. Open the solution in visual studio 2019 and build
-5. Hopefully enjoy :)
+4. Open the solution in visual studio 2010 and build
+5. Hopefully it builds successfully!
 
+# Feedback
+Please give feedback if you find a bug or an issue! Create a issue and i'll try to fix it the next update!
 ## Showcase
 https://github.com/user-attachments/assets/f090e5f4-538d-457f-8189-2c5b98579984
 
 
+## Disclaimer
+This fork was partially created with AI. I understand some of the modding community dislike it and I completely understand. The driver works and there are little to no issues in the code right now. I apologize in advance anyways.
+
 ## Attributions
-- [EinTim23](https://github.com/EinTim23/) for Reverse engineering the xbox 360s HID and controller implementation and implementing this driver
-- [localcc](https://github.com/localcc/) for providing help about low level USB related questions and beaming the idea of doing this into my head
-- [Rapidjson](https://github.com/Tencent/rapidjson/) JSON library used to save/load user defined mappings
-- [Lufa](https://github.com/abcminiuser/lufa) HID report descriptor parser implementation used in hiddriver360 is derived from their implementation
+- [EinTim23](https://github.com/EinTim23/) for reverse engineering the xbox 360s HID and controller implementation and implementing this driver.
+- [localcc](https://github.com/localcc/) for providing help about low level USB related questions and beaming the idea of doing this into my head.
+- [Rapidjson](https://github.com/Tencent/rapidjson/) JSON library used to save/load user defined mappings.
+- [Lufa](https://github.com/abcminiuser/lufa) HID report descriptor parser implementation used in hiddriver360 is derived from their implementation.
 - [iMoD1998](https://github.com/iMoD1998) Creating the Detours library used in hiddriver360
+- [xe0nnn](https://github.com/xe0nnncode) Adding features like rumble and adaptive triggers.
+-[Good Ware](https://www.flaticon.com/free-icons/joystick) Icon created by Good Ware - Flaticon.

@@ -55,6 +55,9 @@ Please give feedback if you find a bug or an issue! Create a issue and i'll try 
 https://github.com/user-attachments/assets/f090e5f4-538d-457f-8189-2c5b98579984
 
 
+## Disclaimer
+This fork was partially created with AI. I understand some of the modding community dislike it and I completely understand. The driver works and there are little to no issues in the code right now. I apologize in advance anyways.
+
 ## Attributions
 - [EinTim23](https://github.com/EinTim23/) for reverse engineering the xbox 360s HID and controller implementation and implementing this driver.
 - [localcc](https://github.com/localcc/) for providing help about low level USB related questions and beaming the idea of doing this into my head.

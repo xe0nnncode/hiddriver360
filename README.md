@@ -27,16 +27,16 @@ Experimental on-console HID driver focussing on providing third party, non xinpu
 4. enjoy :)
 
 ## How to use adaptive triggers!
-### BACK + D-pad = Configure LEFT trigger (L2)
-### START + D-pad = Configure RIGHT trigger (R2)
+BACK + D-pad = Configure LEFT trigger (L2)
+START + D-pad = Configure RIGHT trigger (R2)
 
-### Right Trigger
+Right Trigger
 Start + D-Pad Up/Down = Strength +1 or -1
 Start + D-Pad Left/Right = Previous or Next mode (Setting mode to "Off" requires you to unplug and replug your controller, looking to fix this in a future update!)
 RB + Start + D-Pad Up/Down = Start Position
 LB + Start + D-Pad Up/Down = Frequency +1 or -1
 
-### Left Trigger
+Left Trigger
 Back + D-Pad Up/Down = Strength +1 or -1
 Back + D-Pad Left/Right = Previous or Next mode 
 RB + Back + D-Pad Up/Down = Start Position

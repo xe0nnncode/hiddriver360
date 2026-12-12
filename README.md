@@ -65,3 +65,4 @@ This fork was partially created with AI. I understand some of the modding commun
 - [Lufa](https://github.com/abcminiuser/lufa) HID report descriptor parser implementation used in hiddriver360 is derived from their implementation.
 - [iMoD1998](https://github.com/iMoD1998) Creating the Detours library used in hiddriver360
 - [xe0nnn](https://github.com/xe0nnncode) Adding features like rumble and adaptive triggers.
+-[Good Ware](https://www.flaticon.com/free-icons/joystick) Icon created by Good Ware - Flaticon.

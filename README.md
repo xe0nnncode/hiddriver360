@@ -1,5 +1,5 @@
 # HidDriver 360
-Experimental on-console HID driver focussing on providing third party, non xinput controller support to the xbox 360 without dongles.
+HID driver focusing on providing third party, non xinput controller support to the xbox 360 without dongles.
 
 ## What works
 - Supports both 17559 retail and 17489 devkit dashboards
